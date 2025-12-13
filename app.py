@@ -55,7 +55,7 @@ if not st.session_state.user_email:
     if st.button("Login"):
         if "@" in email:
             st.session_state.user_email = email
-            st.experimental_rerun()
+            st.rerun()
         else:
             st.error("Enter a valid email")
     st.stop()
